@@ -1,3 +1,2 @@
-I'm one of the owners of **OrbitalSMP**, a Minecraft survival multiplayer server.
-
-**Join:** orbitalsmp.net
+- **[OrbitalSMP](https://orbitalsmp.net/):** Co-owner of this Minecraft server with [MahanYTT](https://github.com/MahanYTT).
+- **VIctory MA:** CEO alongside [MahanYTT](https://github.com/MahanYTT).
