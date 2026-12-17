@@ -2,7 +2,7 @@
 
 # Schnackee (`@schnackie`)
 
-Native Rust desktop & AI engineering, systems & graphics layers, low-footprint cross-platform software, and Minecraft modding & infrastructure.
+Building native desktop apps, graphics compatibility layers, self-hosted tools, and Minecraft mods & servers.
 
 <a href="https://schnackee.tech"><img src="https://img.shields.io/badge/schnackee.tech-09090b?style=flat-square&logo=safari&logoColor=34d399" alt="schnackee.tech"/></a>
 <a href="https://github.com/schnackie"><img src="https://komarev.com/ghpvc/?username=schnackie&color=34d399&style=flat-square&label=VIEWS" alt="Profile views"/></a>
@@ -12,11 +12,11 @@ Native Rust desktop & AI engineering, systems & graphics layers, low-footprint c
 
 ## Featured Projects
 
-- **[VIctory-MA](https://github.com/schnackie/VIctory-MA)** — Native x86-64 Xbox Series X|S compatibility layer for Windows that runs Xbox titles directly on PC without VM emulation (`Rust`, `C++` & `HLSL` — `D3D12.X` → `DX12` translation, `RDNA2` → `DXIL` shader recompiler, NVIDIA DLSS / Multi-Frame Gen & AMD FSR 3/4)
-- **Kova AI Studio** *(Coming Soon)* — Native `Rust` GPU-accelerated AI engineering desktop IDE & loopback daemon with zero Electron/WebView overhead (`eframe` / `egui` + `kova-core`, local `.strata` MoE & `llama.cpp` GGUF inference, autonomous workspace/LSP/shell tools & `ML-KEM-768` post-quantum encrypted Android companion)
-- **MA Music** *(Coming Soon)* — Self-hosted cross-platform music streaming platform pairing 120Hz Android/iOS & desktop clients (syllable-synced lyrics, WebGL shader visuals, offline caching & real-time WebSocket sync) with a `<25 MB` RAM single-binary `Go` + WAL SQLite server (`Go`, `TypeScript`, `Rust`, `Kotlin` & `Swift`)
-- **Valence Reborn** *(Coming Soon)* — Client-side Fabric mod for Minecraft `26.2` that renders live word-synced karaoke lyrics for whatever audio you are listening to via a Dynamic Island HUD and spring-physics 3D floating typography inside the game world (`Java 25`, `GLSL` & `Python`)
-- **[OrbitalSMP](https://orbitalsmp.net)** — Self-hosted cross-play Minecraft SMP network supporting vanilla Java & Bedrock clients across PC, console & mobile with all custom gameplay systems running 100% server-side (no client modpacks)
+- **[VIctory-MA](https://github.com/schnackie/VIctory-MA):** Windows x86-64 compatibility layer for running Xbox Series X|S games on PC, with `D3D12.X` to `DX12` translation, an `RDNA2` to `DXIL` shader recompiler, DLSS, and FSR 3/4 (`Rust`, `C++`, `HLSL`).
+- **Kova AI Studio** *(Coming Soon)*: Native `Rust` desktop IDE (`eframe`/`egui`) and local inference daemon for `.strata` MoE and `llama.cpp` GGUF models, with an encrypted Android companion and static web frontend (`Rust`, `HTML`, `CSS`, `JavaScript`).
+- **MA Music** *(Coming Soon)*: Self-hosted music streaming app for desktop and 120Hz Android/iOS with synced lyrics, offline playback, and a `<25 MB` RAM `Go` + SQLite server (`TypeScript`, `JavaScript`, `HTML`, `CSS`, `Go`, `Rust`, `Kotlin`, `Swift`).
+- **Valence Reborn** *(Coming Soon)*: Client-side Minecraft `26.2` Fabric mod that shows live karaoke-synced lyrics in a top-bar HUD and 3D floating text in the game world (`Java 25`, `GLSL`, `Python`).
+- **[OrbitalSMP](https://orbitalsmp.net):** Cross-play Java and Bedrock Minecraft SMP where all custom gameplay runs server-side for vanilla PC, console, and mobile clients.
 
 ## Stack & Environment
 
@@ -28,6 +28,9 @@ Native Rust desktop & AI engineering, systems & graphics layers, low-footprint c
 <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/>
+<img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS"/>
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
 <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
