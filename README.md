@@ -12,11 +12,11 @@ Native Rust desktop & AI engineering, systems & graphics layers, low-footprint c
 
 ## Featured Projects
 
-- **[VIctory-MA](https://github.com/schnackie/VIctory-MA)** — Native x86-64 Xbox Series X|S compatibility layer for Windows (`Rust`, `C++` & `HLSL` — `D3D12.X` → `DX12`, `RDNA2` → `DXIL` shader recompiler, NVIDIA DLSS / Multi-Frame Gen & AMD FSR 3/4; co-led with [`@MahanYTT`](https://github.com/MahanYTT))
-- **Kova AI Studio** *(Coming Soon)* — Pure native `Rust` GPU desktop AI engineering studio & loopback daemon (`eframe` / `egui` + `kova-core`, `.strata` MoE & `llama.cpp` GGUF local inference, post-quantum `ML-KEM-768` encrypted Android companion)
-- **MA Music** *(Coming Soon)* — Low-RAM cross-platform desktop, mobile & self-hosted music platform (`Rust`, `Go`, `TypeScript`, `Kotlin` & `Swift`)
-- **Valence Reborn** *(Coming Soon)* — Real-time synced karaoke lyrics Fabric client mod for Minecraft `26.2` (`Java 25`, `GLSL` & `Python` — Dynamic Island HUD & spring-physics 3D world typography)
-- **[OrbitalSMP](https://orbitalsmp.net)** — Custom self-hosted Minecraft SMP infrastructure (co-owned with [`@MahanYTT`](https://github.com/MahanYTT))
+- **[VIctory-MA](https://github.com/schnackie/VIctory-MA)** — Native x86-64 Xbox Series X|S compatibility layer for Windows that runs Xbox titles directly on PC without VM emulation (`Rust`, `C++` & `HLSL` — `D3D12.X` → `DX12` translation, `RDNA2` → `DXIL` shader recompiler, NVIDIA DLSS / Multi-Frame Gen & AMD FSR 3/4)
+- **Kova AI Studio** *(Coming Soon)* — Native `Rust` GPU-accelerated AI engineering desktop IDE & loopback daemon with zero Electron/WebView overhead (`eframe` / `egui` + `kova-core`, local `.strata` MoE & `llama.cpp` GGUF inference, autonomous workspace/LSP/shell tools & `ML-KEM-768` post-quantum encrypted Android companion)
+- **MA Music** *(Coming Soon)* — Self-hosted cross-platform music streaming platform pairing 120Hz Android/iOS & desktop clients (syllable-synced lyrics, WebGL shader visuals, offline caching & real-time WebSocket sync) with a `<25 MB` RAM single-binary `Go` + WAL SQLite server (`Go`, `TypeScript`, `Rust`, `Kotlin` & `Swift`)
+- **Valence Reborn** *(Coming Soon)* — Client-side Fabric mod for Minecraft `26.2` that renders live word-synced karaoke lyrics for whatever audio you are listening to via a Dynamic Island HUD and spring-physics 3D floating typography inside the game world (`Java 25`, `GLSL` & `Python`)
+- **[OrbitalSMP](https://orbitalsmp.net)** — Self-hosted cross-play Minecraft SMP network supporting vanilla Java & Bedrock clients across PC, console & mobile with all custom gameplay systems running 100% server-side (no client modpacks)
 
 ## Stack & Environment
 
