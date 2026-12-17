@@ -16,7 +16,7 @@ Building native desktop apps, graphics compatibility layers, self-hosted tools, 
 - **Kova AI Studio** *(Coming Soon)*: Native `Rust` desktop IDE (`eframe`/`egui`) and local inference daemon for `.strata` MoE and `llama.cpp` GGUF models, with an encrypted Android companion and static web frontend (`Rust`, `HTML`, `CSS`, `JavaScript`).
 - **MA Music** *(Coming Soon)*: Self-hosted music streaming app for desktop and 120Hz Android/iOS with synced lyrics, offline playback, and a `<25 MB` RAM `Go` + SQLite server (`TypeScript`, `JavaScript`, `HTML`, `CSS`, `Go`, `Rust`, `Kotlin`, `Swift`).
 - **Valence Reborn** *(Coming Soon)*: Client-side Minecraft `26.2` Fabric mod that shows live karaoke-synced lyrics in a top-bar HUD and 3D floating text in the game world (`Java 25`, `GLSL`, `Python`).
-- **[OrbitalSMP](https://orbitalsmp.net):** Cross-play Java and Bedrock Minecraft SMP where all custom gameplay runs server-side for vanilla PC, console, and mobile clients.
+- **[OrbitalSMP](https://orbitalsmp.net):** The best Minecraft SMP server.
 
 ## Stack & Environment
 
