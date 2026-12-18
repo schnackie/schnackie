@@ -14,7 +14,7 @@ Building native desktop apps, graphics compatibility layers, self-hosted tools, 
 
 - **[VIctory-MA](https://github.com/schnackie/VIctory-MA):** Windows x86-64 compatibility layer for running Xbox Series X|S games on PC, with `D3D12.X` to `DX12` translation, an `RDNA2` to `DXIL` shader recompiler, DLSS, and FSR 3/4 (`Rust`, `C++`, `HLSL`).
 - **Kova AI Studio** *(Coming Soon)*: Native `Rust` desktop IDE (`eframe`/`egui`) and local inference daemon for `.strata` MoE and `llama.cpp` GGUF models, with an encrypted Android companion and static web frontend (`Rust`, `HTML`, `CSS`, `JavaScript`).
-- **[MA Music](https://github.com/MahanYTT/ma-music-releases)**: Self-hosted music streaming app for desktop and 120Hz Android/iOS with synced lyrics, offline playback, and a `<25 MB` RAM `Go` + SQLite server (`TypeScript`, `JavaScript`, `HTML`, `CSS`, `Go`, `Rust`, `Kotlin`, `Swift`).
+- [**MA Music**](https://github.com/MahanYTT/ma-music-releases): Self-hosted music streaming app for desktop and 120Hz Android/iOS with synced lyrics, offline playback, and a `<25 MB` RAM `Go` + SQLite server (`TypeScript`, `JavaScript`, `HTML`, `CSS`, `Go`, `Rust`, `Kotlin`, `Swift`). I also built the [MA Music website](https://mahanytt.com/ma-music/).
 - **Valence Reborn** *(Coming Soon)*: Client-side Minecraft `26.2` Fabric mod that shows live karaoke-synced lyrics in a top-bar HUD and 3D floating text in the game world (`Java 25`, `GLSL`, `Python`).
 - **[OrbitalSMP](https://orbitalsmp.net):** The best Minecraft SMP server.
 
@@ -27,13 +27,14 @@ Building native desktop apps, graphics compatibility layers, self-hosted tools, 
 <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C"/>
 <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
+<img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<br/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/>
 <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
-<img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/HLSL-0067B8?style=flat-square" alt="HLSL"/>
 <img src="https://img.shields.io/badge/GLSL-5586A4?style=flat-square&logo=opengl&logoColor=white" alt="GLSL"/>
 <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell"/>
@@ -44,6 +45,7 @@ Building native desktop apps, graphics compatibility layers, self-hosted tools, 
 <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS"/>
 <img src="https://img.shields.io/badge/DirectX_12-107C10?style=flat-square" alt="DirectX 12"/>
 <img src="https://img.shields.io/badge/DXIL-107C10?style=flat-square" alt="DXIL"/>
+<br/>
 <img src="https://img.shields.io/badge/GPUI-222222?style=flat-square" alt="GPUI"/>
 <img src="https://img.shields.io/badge/egui-4D4D4D?style=flat-square" alt="egui"/>
 <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
