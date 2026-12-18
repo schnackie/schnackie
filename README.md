@@ -53,6 +53,13 @@ Building native desktop apps, graphics compatibility layers, self-hosted tools, 
 <img src="https://img.shields.io/badge/Fabric-C6B99E?style=flat-square" alt="Fabric"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+<br/>
+<img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" alt="Antigravity"/>
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/>
+<img src="assets/kova-code.svg" alt="Kova Code"/>
+<img src="https://img.shields.io/badge/OpenCode-252525?style=flat-square" alt="OpenCode"/>
+<img src="https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white" alt="Codex"/>
+<img src="https://img.shields.io/badge/OpenHands_Agent-6A51E5?style=flat-square" alt="OpenHands Agent"/>
 
 </div>
 
