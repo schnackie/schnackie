@@ -14,7 +14,7 @@ Building native desktop apps, graphics compatibility layers, self-hosted tools, 
 
 - **[VIctory-MA](https://github.com/schnackie/VIctory-MA):** Windows x86-64 compatibility layer for running Xbox Series X|S games on PC, with `D3D12.X` to `DX12` translation, an `RDNA2` to `DXIL` shader recompiler, DLSS, and FSR 3/4 (`Rust`, `C++`, `HLSL`).
 - **Kova AI Studio** *(Coming Soon)*: Native `Rust` desktop IDE (`eframe`/`egui`) and local inference daemon for `.strata` MoE and `llama.cpp` GGUF models, with an encrypted Android companion and static web frontend (`Rust`, `HTML`, `CSS`, `JavaScript`).
-- **MA Music** *(Coming Soon)*: Self-hosted music streaming app for desktop and 120Hz Android/iOS with synced lyrics, offline playback, and a `<25 MB` RAM `Go` + SQLite server (`TypeScript`, `JavaScript`, `HTML`, `CSS`, `Go`, `Rust`, `Kotlin`, `Swift`).
+- **[MA Music](https://github.com/MahanYTT/ma-music-releases)**: Self-hosted music streaming app for desktop and 120Hz Android/iOS with synced lyrics, offline playback, and a `<25 MB` RAM `Go` + SQLite server (`TypeScript`, `JavaScript`, `HTML`, `CSS`, `Go`, `Rust`, `Kotlin`, `Swift`).
 - **Valence Reborn** *(Coming Soon)*: Client-side Minecraft `26.2` Fabric mod that shows live karaoke-synced lyrics in a top-bar HUD and 3D floating text in the game world (`Java 25`, `GLSL`, `Python`).
 - **[OrbitalSMP](https://orbitalsmp.net):** The best Minecraft SMP server.
 
