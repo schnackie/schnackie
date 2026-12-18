@@ -74,7 +74,7 @@ Building native desktop apps, graphics compatibility layers, self-hosted tools, 
 <a href="https://orbitalsmp.net"><img src="https://img.shields.io/badge/OrbitalSMP-8B5CF6?style=flat-square&logo=minecraft&logoColor=white" alt="OrbitalSMP"/></a>
 <!-- Uncomment and update handles whenever you want to add X / TikTok:
 <a href="https://x.com/Schnackee"><img src="https://img.shields.io/badge/X-@Schnackee-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
-<a href="https://tiktok.com/@Schnackee"><img src="https://img.shields.io/badge/TikTok-@Schnackee-010101?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok"/></a>
+<a href="https://tiktok.com/@Schnackeee"><img src="https://img.shields.io/badge/TikTok-@Schnackee-010101?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok"/></a>
 -->
 
 </div>
