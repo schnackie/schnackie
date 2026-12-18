@@ -70,7 +70,7 @@ Building native desktop apps, graphics compatibility layers, self-hosted tools, 
 <div align="center">
 
 <a href="https://schnackee.tech"><img src="https://img.shields.io/badge/Portfolio-schnackee.tech-111115?style=flat-square" alt="Website"/></a>
-<a href="https://youtube.com/@Schnackee"><img src="https://img.shields.io/badge/YouTube-@Schnackee-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="https://www.youtube.com/@Schnackeee"><img src="https://img.shields.io/badge/YouTube-@Schnackeee-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"/></a>
 <a href="https://orbitalsmp.net"><img src="https://img.shields.io/badge/OrbitalSMP-8B5CF6?style=flat-square&logo=minecraft&logoColor=white" alt="OrbitalSMP"/></a>
 <!-- Uncomment and update handles whenever you want to add X / TikTok:
 <a href="https://x.com/Schnackee"><img src="https://img.shields.io/badge/X-@Schnackee-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
