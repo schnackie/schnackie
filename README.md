@@ -16,7 +16,7 @@ Building native desktop apps, graphics compatibility layers, self-hosted tools, 
 
 The best Minecraft SMP server.
 
-<a href="https://orbitalsmp.net/"><img src="assets/orbitalsmp.gif" width="640" alt="OrbitalSMP world flyover" /></a>
+<a href="https://orbitalsmp.net/"><img src="assets/orbital-logo.png" width="180" alt="OrbitalSMP logo" /></a>
 
 ### [MA Music](https://github.com/MahanYTT/ma-music-releases)
 
