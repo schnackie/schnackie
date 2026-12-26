@@ -12,11 +12,13 @@ Building native desktop apps, graphics compatibility layers, self-hosted tools, 
 
 ## Featured Projects
 
+<a href="https://orbitalsmp.net/"><img align="right" src="assets/orbital-logo.png" width="84" alt="OrbitalSMP logo" /></a>
+
 ### [OrbitalSMP](https://orbitalsmp.net)
 
 The best Minecraft SMP server.
 
-<a href="https://orbitalsmp.net/"><img src="assets/orbital-logo.png" width="180" alt="OrbitalSMP logo" /></a>
+<br clear="right" />
 
 ### [MA Music](https://github.com/MahanYTT/ma-music-releases)
 
