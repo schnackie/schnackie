@@ -12,37 +12,36 @@ Building native desktop apps, graphics compatibility layers, self-hosted tools, 
 
 ## Featured Projects
 
-<a href="https://orbitalsmp.net/"><img align="right" src="assets/orbital-logo.png" width="84" alt="OrbitalSMP logo" /></a>
-
-### [OrbitalSMP](https://orbitalsmp.net)
-
-The best Minecraft SMP server.
-
-<br clear="right" />
-
-<a href="https://mahanytt.com/ma-music/"><img align="right" src="assets/ma-music-website.webp" width="38%" alt="MA Music website homepage" /></a>
-
-### [MA Music](https://github.com/MahanYTT/ma-music-releases)
-
-Self-hosted music streaming app for desktop and 120Hz Android/iOS with synced lyrics, offline playback, and a `<25 MB` RAM `Go` + SQLite server (`TypeScript`, `JavaScript`, `HTML`, `CSS`, `Go`, `Rust`, `Kotlin`, `Swift`). I also built the [MA Music website](https://mahanytt.com/ma-music/).
-
-<br clear="right" />
-
-<a href="https://github.com/MahanYTT/VIctory-MA"><img align="right" src="assets/victory-ma.png" width="84" alt="VIctory-MA logo" /></a>
-
-### [VIctory-MA](https://github.com/MahanYTT/VIctory-MA)
-
-Windows x86-64 compatibility layer for running Xbox Series X|S games on PC, with `D3D12.X` to `DX12` translation, an `RDNA2` to `DXIL` shader recompiler, DLSS, and FSR 3/4 (`Rust`, `C++`, `HLSL`).
-
-<br clear="right" />
-
-<img align="right" src="assets/valence-reborn.gif" width="38%" alt="Valence Reborn Minecraft gameplay showing animated 3D lyrics and the karaoke HUD" />
-
-### Valence Reborn
-
-*Coming soon.* Client-side Minecraft `26.2` Fabric mod that shows live karaoke-synced lyrics in a top-bar HUD and 3D floating text in the game world (`Java 25`, `GLSL`, `Python`).
-
-<br clear="right" />
+<table>
+  <tr>
+    <td width="62%" valign="middle">
+      <h3><a href="https://orbitalsmp.net">OrbitalSMP</a></h3>
+      <p>The best Minecraft SMP server.</p>
+    </td>
+    <td width="38%" align="center" valign="middle"><a href="https://orbitalsmp.net/"><img src="assets/orbital-logo.png" width="104" alt="OrbitalSMP logo" /></a></td>
+  </tr>
+  <tr>
+    <td width="62%" valign="middle">
+      <h3><a href="https://github.com/MahanYTT/ma-music-releases">MA Music</a></h3>
+      <p>Self-hosted music streaming app for desktop and 120Hz Android/iOS with synced lyrics, offline playback, and a <code>&lt;25 MB</code> RAM <code>Go</code> + SQLite server (<code>TypeScript</code>, <code>JavaScript</code>, <code>HTML</code>, <code>CSS</code>, <code>Go</code>, <code>Rust</code>, <code>Kotlin</code>, <code>Swift</code>). I also built the <a href="https://mahanytt.com/ma-music/">MA Music website</a>.</p>
+    </td>
+    <td width="38%" align="center" valign="middle"><a href="https://mahanytt.com/ma-music/"><img src="assets/ma-music-website.webp" width="100%" alt="MA Music website homepage" /></a></td>
+  </tr>
+  <tr>
+    <td width="62%" valign="middle">
+      <h3><a href="https://github.com/MahanYTT/VIctory-MA">VIctory-MA</a></h3>
+      <p>Windows x86-64 compatibility layer for running Xbox Series X|S games on PC, with <code>D3D12.X</code> to <code>DX12</code> translation, an <code>RDNA2</code> to <code>DXIL</code> shader recompiler, DLSS, and FSR 3/4 (<code>Rust</code>, <code>C++</code>, <code>HLSL</code>).</p>
+    </td>
+    <td width="38%" align="center" valign="middle"><a href="https://github.com/MahanYTT/VIctory-MA"><img src="assets/victory-ma.png" width="104" alt="VIctory-MA logo" /></a></td>
+  </tr>
+  <tr>
+    <td width="62%" valign="middle">
+      <h3>Valence Reborn</h3>
+      <p><em>Coming soon.</em> Client-side Minecraft <code>26.2</code> Fabric mod that shows live karaoke-synced lyrics in a top-bar HUD and 3D floating text in the game world (<code>Java 25</code>, <code>GLSL</code>, <code>Python</code>).</p>
+    </td>
+    <td width="38%" align="center" valign="middle"><img src="assets/valence-reborn.gif" width="100%" alt="Valence Reborn Minecraft gameplay showing animated 3D lyrics and the karaoke HUD" /></td>
+  </tr>
+</table>
 
 ### Kova AI Studio
 
